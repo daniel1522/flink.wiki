@@ -6,7 +6,7 @@ Utilice las librerías Card View y Constraint Layout para detalles estéticos en
 
 Hice uso de 2 librerías de terceros, circleimageview para las imágenes de perfil y de las listas así como Picasso que permite la descarga de las mismas y el almacenamiento en caché para un buen performance.
 
-Para el servicio que obtiene los datos se utilizaron las clases integradas de Android más el uso de Async Task para la descarga del JSON.
+Para el servicio que obtiene los datos se utilizaron las clases integradas de Android más el uso de Async Task para la obtención del JSON en segundo plano.
 
 
 
