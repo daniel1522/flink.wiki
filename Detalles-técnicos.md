@@ -1,6 +1,6 @@
 Para la aplicación utilicé un diseño con componentes de Material Design intentando darle buena estética y una presentación simple para el usuario final.
 
-Se utilizó Recycler View para la lista principal, en la cual intenté que se entendieran lo mas simple posible los detalles principales del personaje.
+Se utilizó Recycler View para la lista principal, colocando los datos de tal forma que se entendieran lo mas simple posible los detalles principales del personaje.
 
 Utilice las librerías Card View y Constraint Layout para detalles estéticos en la interfaz.
 
